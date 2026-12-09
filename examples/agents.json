@@ -1,0 +1,22 @@
+{
+  "agents": [
+    {
+      "id": "codex",
+      "name": "Codex",
+      "kind": "cli",
+      "capabilities": ["coding", "review"]
+    },
+    {
+      "id": "claude-code",
+      "name": "Claude Code",
+      "kind": "cli",
+      "capabilities": ["coding", "planning"]
+    },
+    {
+      "id": "deepseek",
+      "name": "DeepSeek",
+      "kind": "cli",
+      "capabilities": ["coding", "reasoning"]
+    }
+  ]
+}
