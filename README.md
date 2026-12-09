@@ -29,6 +29,9 @@ For the MCP server:
 python -m pip install -e ".[mcp]"
 ```
 
+Version 0.1 uses the MCP 1.x `FastMCP` API. MCP 2.x renamed that API and will be
+supported in a later release.
+
 The default state directory is `~/.agent-taskbus`. Override it with
 `AGENT_TASKBUS_HOME`.
 
